@@ -1,4 +1,9 @@
 \documentclass[mat1, tisk]{fmfdelo}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage{booktabs}
+\usepackage{hyperref}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % METAPODATKI
@@ -8,7 +13,7 @@
 \avtor{Špela Hriberšek}
 
 % - naslov dela v slovenščini
-\naslov{...}
+\naslov{ANALIZA OKOLJSKIH KAZALNIKOV NA PODROČJU EVROPSKE UNIJE}
 
 % - naslov dela v angleščini
 \title{...}
@@ -54,8 +59,7 @@
 % ...
 }
 
-% - ime datoteke z viri (vključno s končnico .bib), če uporabljate BibTeX
-% \literatura{....bib}
+\literatura{literatura.bib}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % DODATNE DEFINICIJE
@@ -79,8 +83,105 @@
 % \section{Uvod}
 % ...
 
-% \section{...}
-% ...
+
+% ============================================================
+% Poglavje: Podatki
+% Vstavi v main.tex z:  \input{podatki}
+% Mesta v [oglatih oklepajih] so za tvoje podatke, preveri jih!
+% ============================================================
+
+\section{Podatki}
+\label{sec:podatki}
+
+Izbor kazalnikov temelji na modelu STIRPAT, ki je podrobneje predstavljen
+v razdelku~\ref{sec:stirpat}.
+Vsi podatki so bili sneti z Eurostata za leta 2010-2024. Nekateri imajo v podatkovni bazi 
+znake, ki pomenijo začasne, ocenjene podatke, spremembo definicije ali pa prelom v časovni 
+vrsti. Ker sem te opombe zanemarila, lahko kasnejši izračuni vsebujejo dodatno napako. 
+Njihove definicije in utemeljitev izbire sledijo v nadaljevanju.
+
+\subsection{Emisije toplogrednih plinov}
+\label{subsec:emisije}
+
+Odvisna spremenljivka v tej analizi so emisije toplogrednih plinov po državah članicah EU. Podatki izhajajo iz 
+Eurostatove zbirke \textit{Greenhouse gas emissions by source sector} (šifra \texttt{env\_air\_gge}), ki so bili pridobljeni od 
+Evropske agencije za okolje (EEA). Med toplogredne pline prištevamo ogljikov dioksid (CO$_2$), metan (CH$_4$), 
+didušikov oksid (N$_2$O), fluorirane pline, med njimi fluorirane ogljikovodike (HFC) in perfluorirane ogljikovodike 
+(PFC), žveplov heksafluorid (SF$_6$) ter dušikov trifluorid (NF$_3$) \cite{eurostat_env_air_gge_metadata}. Enota je 
+tisoč ton izpušnih plinov. 
+
+\subsection{BDP}
+\label{subsec:BDP}
+
+Prvi izbrani kazalnik je bruto domači proizvod na prebivalca (šifra \texttt{nama\_10\_pc}), 
+ki sem ga v tej nalogi uporabila kot merilo blaginje (A), saj se to pogosto pojavlja 
+v literaturi, npr. \cite{ulucak2021}. Podatki so letni, 
+cene pa so vzete iz referenčnega leta 2020, da sem v podatkih izničila učinek inflacije.
+
+Eurostat bruto domači proizvod (BDP) definira kot skupno vrednost proizvodov in storitev, 
+ki jih v nekem obdobju (navadno leto ali četrtletje) proizvede izbrana ekonomija. Pove, 
+kako se obseg ekonomije spreminja skozi čas, velikokrat pa je uporabljen tudi kot merilo 
+blaginje \cite{eurostat_gdp_def}.
+
+\subsection{Prebivalstvo}
+\label{subsec:prebivalstvo}
+
+Podatki o prebivalstvu (P) (šifra \texttt{demo\_pjan}) so 
+podani za 1. januar v določenem letu. Kot pojasnjujejo Ulucak idr. \cite{ulucak2021},
+rast populacije pomeni večjo potrebo po energiji in transportu, posledično pa tudi večjo
+proizvodnjo toplogrednih plinov.
+
+\subsection{Energetska intenzivnost}
+\label{subsec:intenzivnost}
+
+Naslednji kazalnik je energetska intenzivnost (šifra \texttt{nrg\_ind\_ei}). Eurostat jo definira kot 
+enote energije na eno enoto BDP. Indikator je pogosto uporabljen kot približek za energijsko 
+učinkovitost. Eurostat poudarja, da je za primerjavo različnih časovnih obdobij na enem
+območju podatke bolje izraziti v verižno povezanih obsegih 
+(angl.~\textit{chain linked volumes}), za primerjavo po državah v istem obdobju pa PPS
+(angl.~\textit{purchasing power standards}) vrednosti, ki izravnajo razlike v cenah med
+državami \cite{eurostat_nrg_ind_ei}. 
+
+\subsection{Stopnja urbanizacije}
+\label{subsec:urbanizacija}
+ 
+Motivacija za izbiro kazalnika delež urbanega prebivalstva (šifra \texttt{lfst\_r\_pgauwsn}) 
+je članek \cite{ulucak2021}, ki za sredozemske države 
+ugotavlja, da je višja stopnja urbanizacije povezana z nižjimi emisijami. Ta rezultat je 
+presenetljiv, saj po enačbi urbanizacija povečuje emisije prek transporta, gradnje, 
+populacije in drugega. Vendar pa avtorji navajajo, da je lahko razlog za negativno 
+korelacijo tehnološki napredek in prednosti obsega v mestih (npr. javni prevoz, gosta 
+poselitev, skupna infrastruktura).
+
+Kot urbano prebivalstvo sem vzela ljudi, ki živijo v večjih in manjših mestih ter 
+predmestjih. Število teh prebivalcev sem delila s številom vseh prebivalcev, da sem 
+dobila delež urbanega prebivalstva. Podatki temeljijo na anketi, obsegajo pa prebivalstvo 
+nad petnajst let, vendar pa je delež precej blizu deležu izračunanem na celotnem prebivalstvu.
+
+\subsection{Delež predelovalnih dejavnosti}
+\label{subsec:predelovalnedej}
+
+Delež predelovalnih dejavnosti (šifra \texttt{nama\_10\_a10}) sem izbrala, saj se pojavi v več člankih, 
+na primer \cite{cooray2024}, kjer je predelovalna dejavnost vključena kot pojasnjevalna 
+spremenljivka emisij CO$_2$ v državah EU, vendar rezultati niso enoznačni.
+
+Predelovalne dejavnosti je Eurostat definiral kot predelavo materialov, surovin ali delov v 
+nove proizvode, obsegajo pa zelo širok spekter dejavnosti \cite{eurostat_manufacturing}. 
+Podatki, ki jih uporabim v tej analizi so izraženi kot delež dodane vrednosti predelovalnih 
+dejavnosti v skupni dodani vrednosti gospodarstva. Ker so podatki za države izračunani po 
+enotnih pravilih, so primerljivi med državami \cite{eurostat_nama_10_gdp}.
+
+\subsection{Delež obnovljivih virov}
+\label{subsec:obnovljivi}
+
+Delež obnovljivih virov energije (šifra \texttt{nrg\_ind\_ren}) je zadnji kazalnik,
+ki sem ga izbrala, saj so Ulucak idr. \cite{ulucak2021} ugotovili, da je raba obnovljive energije 
+povezana z nižjimi emisijami CO$_2$, kazalnik pa se pojavlja tudi v drugih uporabah metode STIRPAT.
+Podatki so letni, izraženi kot delež obnovljivih virov energije glede na porabljeno energijo 
+\cite{eurostat_nrg_ren}. Obnovljivi viri energije so tisti viri, ki se naravno obnavljajo 
+sami. Najbolj tipični primeri so sončna in vetrna energija ter biomasa \cite{eurostat_glossary_res}. 
+
+
 
 % \section{Zaključek}
 % ...

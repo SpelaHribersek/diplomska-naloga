@@ -1,0 +1,252 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global}
+    \entry{cooray2024}{article}{}
+      \name{author}{2}{}{%
+        {{hash=b9bc4aa4b3187585a97244178beda052}{%
+           family={Cooray},
+           familyi={C\bibinitperiod},
+           given={Arusha},
+           giveni={A\bibinitperiod}}}%
+        {{hash=af244342989ab4fbf8b686603e43e6f4}{%
+           family={Özmen},
+           familyi={Ö\bibinitperiod},
+           given={Ilhan},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a218411c22700933384bd6380530fa1}
+      \strng{fullhash}{2a218411c22700933384bd6380530fa1}
+      \strng{bibnamehash}{2a218411c22700933384bd6380530fa1}
+      \strng{authorbibnamehash}{2a218411c22700933384bd6380530fa1}
+      \strng{authornamehash}{2a218411c22700933384bd6380530fa1}
+      \strng{authorfullhash}{2a218411c22700933384bd6380530fa1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Empirical Economics}
+      \field{title}{Institutions and carbon emissions: an investigation employing {STIRPAT} and machine learning methods}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1007/s00181-024-02579-y
+      \endverb
+    \endentry
+    \entry{eurostat_manufacturing}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{1}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Statistics Explained, \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Businesses_in_the_manufacturing_sector}}
+      \field{note}{Podatki iz decembra 2025. Dostopano: 24. 11. 2026}
+      \field{title}{Businesses in the manufacturing sector}
+      \field{year}{2026}
+    \endentry
+    \entry{eurostat_nrg_ind_ei}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{2}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ec.europa.eu/eurostat/cache/metadata/en/nrg_ind_ei_esmsip2.htm}}
+      \field{note}{Evropska komisija. Zadnja posodobitev metapodatkov: 29. 1. 2024. Dostopano: 23. 11. 2026}
+      \field{title}{Energy intensity ({nrg\_ind\_ei}): reference metadata}
+      \field{year}{2024}
+    \endentry
+    \entry{eurostat_glossary_res}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{3}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Statistics Explained, \url{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Renewable_energy_sources}}
+      \field{note}{Dostopano: 24. 11. 2026}
+      \field{title}{Glossary: Renewable energy sources}
+      \field{year}{2026}
+    \endentry
+    \entry{eurostat_env_air_gge_metadata}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{4}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ec.europa.eu/eurostat/cache/metadata/en/env_air_gge_esms.htm}}
+      \field{note}{Metapodatki zadnjič posodobljeni 2. 5. 2023. Dostopano 25. 11. 2026.}
+      \field{title}{Greenhouse gas emissions by source sector (env\_air\_gge): Reference metadata in Euro SDMX Metadata Structure (ESMS)}
+      \field{year}{2023}
+    \endentry
+    \entry{eurostat_gdp_def}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{5}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{European statistics learning hub, Statistics for beginners}
+      \field{note}{Dostop: 5.~11.~2026}
+      \field{title}{Gross domestic product ({GDP})}
+      \verb{urlraw}
+      \verb https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/gross-domestic-product
+      \endverb
+      \verb{url}
+      \verb https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/gross-domestic-product
+      \endverb
+    \endentry
+    \entry{eurostat_nama_10_gdp}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{6}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm}}
+      \field{note}{Zadnja posodobitev metapodatkov: 28. 1. 2025. Dostopano: 24. 11. 2026}
+      \field{title}{Gross domestic product ({GDP}) and main components (output, expenditure and income) -- annual data ({nama\_10\_gdp}): reference metadata}
+      \field{year}{2025}
+    \endentry
+    \entry{eurostat_nrg_ren}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=533195c920679b5848eb14c3f57cc69c}{%
+           family={{Eurostat}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{fullhash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{bibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorbibnamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authornamehash}{533195c920679b5848eb14c3f57cc69c}
+      \strng{authorfullhash}{533195c920679b5848eb14c3f57cc69c}
+      \field{extraname}{7}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ec.europa.eu/eurostat/cache/metadata/en/nrg_ren_esmsip2.htm}}
+      \field{note}{Zadnja posodobitev metapodatkov: 30. 10. 2026. Dostopano: 24. 11. 2026}
+      \field{title}{Share of renewable energy ({nrg\_ren}): reference metadata}
+      \field{year}{2026}
+    \endentry
+    \entry{ulucak2021}{article}{}
+      \name{author}{3}{}{%
+        {{hash=cbabf693c9850d4fb90df812bfcbdd42}{%
+           family={Ulucak},
+           familyi={U\bibinitperiod},
+           given={Recep},
+           giveni={R\bibinitperiod}}}%
+        {{hash=c07e0935ea790eadb5caefc75a5b40cb}{%
+           family={Erdogan},
+           familyi={E\bibinitperiod},
+           given={Fatma},
+           giveni={F\bibinitperiod}}}%
+        {{hash=7f7f42f04b453f3dd1653fea791840b7}{%
+           family={Bostanci},
+           familyi={B\bibinitperiod},
+           given={Seda\bibnamedelima Hilmiye},
+           giveni={S\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{cc23f2e13e430ff3a64711f8adc35082}
+      \strng{fullhash}{cc23f2e13e430ff3a64711f8adc35082}
+      \strng{bibnamehash}{cc23f2e13e430ff3a64711f8adc35082}
+      \strng{authorbibnamehash}{cc23f2e13e430ff3a64711f8adc35082}
+      \strng{authornamehash}{cc23f2e13e430ff3a64711f8adc35082}
+      \strng{authorfullhash}{cc23f2e13e430ff3a64711f8adc35082}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental Science and Pollution Research}
+      \field{title}{A {STIRPAT}-based investigation on the role of economic growth, urbanization, and energy consumption in shaping a sustainable environment in the {Mediterranean} region}
+      \field{volume}{28}
+      \field{year}{2021}
+      \field{pages}{55290\bibrangedash 55301}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/s11356-021-14860-z
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

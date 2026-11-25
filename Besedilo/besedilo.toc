@@ -1,0 +1,10 @@
+\babel@toc {slovene}{}\relax 
+\contentsline {section}{\numberline {1}Podatki}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Emisije toplogrednih plinov}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}BDP}{1}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Prebivalstvo}{1}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Energetska intenzivnost}{1}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Stopnja urbanizacije}{2}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Delež predelovalnih dejavnosti}{2}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Delež obnovljivih virov}{2}{subsection.1.7}%
+\contentsline {section}{Literatura}{3}{section*.3}%

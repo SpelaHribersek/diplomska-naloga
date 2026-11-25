@@ -1,0 +1,25 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[1] Config.pm:310> INFO - Logfile is 'besedilo.blg'
+[237] biber-MSWIN64:340> INFO - === 
+[328] Biber.pm:419> INFO - Reading 'besedilo.bcf'
+[542] Biber.pm:979> INFO - Found 9 citekeys in bib section 0
+[591] Biber.pm:4419> INFO - Processing section 0
+[628] Biber.pm:4610> INFO - Looking for bibtex file 'literatura.bib' for section 0
+[792] bibtex.pm:1713> INFO - LaTeX decoding ...
+[815] bibtex.pm:1519> INFO - Found BibTeX data source 'literatura.bib'
+[978] UCollate.pm:68> INFO - Overriding locale 'sl-SI' defaults 'variable = shifted' with 'variable = non-ignorable'
+[978] UCollate.pm:68> INFO - Overriding locale 'sl-SI' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[989] Biber.pm:4239> INFO - Sorting list 'nty/global//global/global' of type 'entry' with template 'nty' and locale 'sl-SI'
+[1027] bbl.pm:660> INFO - Writing 'besedilo.bbl' with encoding 'UTF-8'
+[1039] bbl.pm:763> INFO - Output to besedilo.bbl
+[1040] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 2, warning: 28 characters of junk seen at toplevel
+[1040] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 14, warning: 14 characters of junk seen at toplevel
+[1040] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 23, warning: 34 characters of junk seen at toplevel
+[1040] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 32, warning: 47 characters of junk seen at toplevel
+[1040] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 45, warning: 49 characters of junk seen at toplevel
+[1041] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 54, warning: 34 characters of junk seen at toplevel
+[1041] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 63, warning: 47 characters of junk seen at toplevel
+[1041] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 72, warning: 51 characters of junk seen at toplevel
+[1041] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 81, warning: 29 characters of junk seen at toplevel
+[1041] Biber.pm:131> WARN - BibTeX subsystem: C:\Users\spela\AppData\Local\Temp\biber_tmp_gp2C\c61ccb34f23828ed7e5b3976dd87481f_5252.utf8, line 90, warning: 78 characters of junk seen at toplevel
+[1041] Biber.pm:133> INFO - WARNINGS: 10
